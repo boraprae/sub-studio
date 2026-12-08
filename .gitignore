@@ -1,0 +1,13 @@
+node_modules/
+dist/
+dist-server/
+.tmp-jobs/
+*.log
+
+# Exclude local videos, subtitles, uploads, and exported outputs
+uploads/*
+!uploads/.gitkeep
+exports/*
+!exports/.gitkeep
+workspace/*
+!workspace/.gitkeep
